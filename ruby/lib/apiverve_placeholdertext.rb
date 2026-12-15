@@ -4,6 +4,6 @@ require_relative "apiverve_placeholdertext/client"
 
 module APIVerve
   module Placeholdertext
-    VERSION = "1.2.7"
+    VERSION = "1.2.8"
   end
 end
